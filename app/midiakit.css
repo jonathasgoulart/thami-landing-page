@@ -28,15 +28,17 @@ nav .btn{min-height:40px;padding:0 16px;font-size:13px;flex:none}
 @media(max-width:700px){nav .links{display:none}nav .w{justify-content:space-between}}
 
 /* hero */
-.hero{position:relative;min-height:min(92vh,980px);display:grid;background:var(--verde) url(/midiakit/0156.jpg) center 22%/cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
-.hero .w{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;justify-content:space-between;padding-top:28px;padding-bottom:40px}
-.hero .rel{width:min(100%,1100px)}
-.hero .low{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
-.hero .nome{font-size:clamp(64px,12vw,170px);color:var(--v)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(92vh,980px);background:var(--v)}
+.hero .hx{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:40px clamp(20px,4vw,64px) 48px max(clamp(20px,4vw,40px),calc((100vw - 1240px)/2 + 40px))}
+.hero .hf{background:var(--verde) url(/midiakit/0156.jpg) center 20%/cover;min-height:420px}
+.hero .rel{width:100%;max-width:560px}
+.hero .nome{font-size:clamp(72px,11vw,180px);color:var(--creme);margin-top:8px}
 .hero p{font-size:clamp(18px,2vw,22px);max-width:34ch;color:var(--branco)}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-@media(max-width:760px){.hero .low{grid-template-columns:1fr}}
+.hero .btn{background:var(--preto);border-color:var(--preto)}
+.hero .btn.o{background:transparent;color:var(--branco);border-color:var(--branco)}
+.hero .btn:hover{background:var(--branco);color:var(--v);border-color:var(--branco)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .hf{order:-1;min-height:72vh;background-position:center 15%}}
 
 /* links */
 .lk{background:var(--creme);color:var(--preto);padding:28px 0}

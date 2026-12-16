@@ -121,20 +121,21 @@ export default function MidiaKit() {
       </nav>
 
       <header className="hero" id="topo">
-        <div className="w">
-          <img className="rel" src={`${IMG}relevuras-vermelho.png`} alt="RELEVURAS" />
-          <div className="low">
-            <div>
-              <p>Voz magnética, potência de palco e a renovação sofisticada da música preta brasileira.</p>
-              <div className="ctas">
-                <a className="btn" href={ALB} {...ext}>Ouvir Relevuras</a>
-                <a className="btn o" href="#contato">Contratar show</a>
-                <a className="btn o" href="#press-kit">Mídia kit</a>
-              </div>
-            </div>
+        <div className="hx">
+          <div>
+            <img className="rel" src={`${IMG}relevuras-bege.png`} alt="RELEVURAS" />
             <h1 className="nome">THAMI</h1>
           </div>
+          <div>
+            <p>Voz magnética, potência de palco e a renovação sofisticada da música preta brasileira.</p>
+            <div className="ctas">
+              <a className="btn" href={ALB} {...ext}>Ouvir Relevuras</a>
+              <a className="btn o" href="#contato">Contratar show</a>
+              <a className="btn o" href="#press-kit">Mídia kit</a>
+            </div>
+          </div>
         </div>
+        <div className="hf" role="img" aria-label="THAMI envolta em tecido cru, key visual de Relevuras" />
       </header>
 
       <section className="lk" aria-label="Links oficiais">
