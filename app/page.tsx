@@ -121,9 +121,9 @@ export default function MidiaKit() {
       </nav>
 
       <header className="hero" id="topo">
-        <div className="hx">
+        <div className="w">
           <div>
-            <img className="rel" src={`${IMG}relevuras-bege.png`} alt="RELEVURAS" />
+            <img className="rel" src={`${IMG}relevuras-vermelho.png`} alt="RELEVURAS" />
             <h1 className="nome">THAMI</h1>
           </div>
           <div>
@@ -135,7 +135,6 @@ export default function MidiaKit() {
             </div>
           </div>
         </div>
-        <div className="hf" role="img" aria-label="THAMI envolta em tecido cru, key visual de Relevuras" />
       </header>
 
       <section className="lk" aria-label="Links oficiais">
